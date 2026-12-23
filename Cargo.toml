@@ -1,0 +1,8 @@
+[package]
+name = "resume-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Pablo Costa's resume, compiled with Rust."
+publish = false
+
+[dependencies]

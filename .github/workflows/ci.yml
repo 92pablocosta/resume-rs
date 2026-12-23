@@ -1,0 +1,14 @@
+name: Compile resume
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo fmt --check
+      - run: cargo test
+      - run: cargo run --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compiled-resume
+          path: dist/
